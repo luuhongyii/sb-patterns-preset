@@ -22,11 +22,6 @@
       "import": "./dist/preset.mjs",
       "types": "./dist/preset.d.ts"
     },
-    "./configuration": {
-      "require": "./dist/configuration.js",
-      "import": "./dist/configuration.mjs",
-      "types": "./dist/configuration.d.ts"
-    },
     "./storiesLoader": {
       "require": "./dist/storiesLoader.js",
       "import": "./dist/storiesLoader.mjs",
